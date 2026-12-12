@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "name": "MusicClub 平台插件总源",
+  "description": "MusicClub 官方签名平台插件汇总索引",
+  "updated_at": "2026-12-12T10:05:46Z",
+  "items": [
+    {
+      "provider_id": "kugou",
+      "display_name": "酷狗音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "kugou-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-kugou-music/releases/download/v1.0.0/kugou-music-1.0.0.zip",
+      "sha256": "9f7ea73866fa58c77fa428e4b23386c5b9cd01063f64b7ca8b05145f279026bc"
+    },
+    {
+      "provider_id": "kuwo",
+      "display_name": "酷我音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "kuwo-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-kuwo-music/releases/download/v1.0.0/kuwo-music-1.0.0.zip",
+      "sha256": "21fd9463f1cd745a537df5e4788f711d0b2087217b7f5761ad239b459a57a888"
+    },
+    {
+      "provider_id": "migu",
+      "display_name": "咪咕音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "migu-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-migu-music/releases/download/v1.0.0/migu-music-1.0.0.zip",
+      "sha256": "e0b9c315bdae232eb7e538feac7f2dfe43bd95d2a710a911bd97c55d11c19573"
+    },
+    {
+      "provider_id": "netease",
+      "display_name": "网易云音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "netease-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-netease-music/releases/download/v1.0.0/netease-music-1.0.0.zip",
+      "sha256": "ac18a547b7f467bd9f856e8babccddf73d71ba0cc1f3b1efef27d48eb5ada85d"
+    },
+    {
+      "provider_id": "qq",
+      "display_name": "QQ音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "qq-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-qq-music/releases/download/v1.0.0/qq-music-1.0.0.zip",
+      "sha256": "8b947d0ee1bc29e47c0fac0ccfa5a233320c6c3b7622815df03e017e611ecf39"
+    }
+  ]
+}
